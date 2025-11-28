@@ -1,0 +1,84 @@
+.latest {
+  margin-top: 40px;
+}
+
+p {
+  font-family: Nunito, sans-serif;
+  font-size: 15.008px;
+  font-weight: 700;
+  line-height: 24px;
+  color: rgb(255, 40, 0);
+  margin: 0;
+}
+h2 {
+  font-family: Nunito, sans-serif;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 40.8px;
+  color: rgb(36, 36, 36);
+}
+
+.card {
+  border-radius: 10px;
+  margin-top: 8px;
+  border: none;
+  box-shadow: 0px 0px 25px 0px #dadada;
+}
+
+.card-title {
+  font-family: Nunito, sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 29px;
+  color: rgb(72, 72, 72);
+  transition: all 0.5s ease-in-out;
+}
+
+.card .card-body {
+  padding: 20px 25px 25px 25px;
+}
+.card-img {
+  overflow: hidden;
+  height: 100%;
+}
+.card img {
+  transition: all 0.5s ease-in-out;
+  height: 100%;
+}
+.card:hover img {
+  transform: scale(1.08);
+}
+.card .card-text {
+  font-family: Nunito, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 23px;
+  margin-bottom: 20px;
+  color: rgb(34, 34, 34);
+}
+.card-btn {
+  font-family: Nunito, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 22.8571px;
+  text-decoration: none;
+  color: rgb(255, 40, 0);
+}
+.card-btn svg {
+  width: 0.875rem;
+  transition: all 0.5s ease-in-out;
+  fill: rgb(255, 40, 0);
+}
+.card-btn:hover svg {
+  transform: translateX(5px);
+}
+.card-title:hover {
+  color: rgb(255, 40, 0);
+}
+.author {
+  top: 200px;
+  left: 25px;
+  backdrop-filter: blur(15px);
+  padding: 5px 20px;
+  border-radius: 10px;
+}
